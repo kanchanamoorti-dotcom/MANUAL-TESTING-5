@@ -1,0 +1,68 @@
+Expain about use case testing with example:
+TEST CASE:
+   Use Case Testing is a black-box testing technique used to verify whether a system works correctly based on real user actions.
+It checks the system from the end user’s point of view, by testing all possible interactions between the user and the application.
+
+IMPORTANTS IN TEST CASE:
+1.Tests end-to-end functionality
+2.Identifies missing or incorrect workflows
+3.Improves user experience
+
+Key Components of a Use Case:
+1.Actor – User interacting with the system
+2.Precondition – Condition before starting
+3.Main Flow – Normal steps
+4.Alternate Flow – Different possible paths
+5.Exception Flow – Error situations
+6.Postcondition – Result after completion
+
+Example: Login Functionality
+1.Use Case: User Login
+2.Actor: Registered User
+3.Precondition: User has a valid username and password
+
+Main Flow:
+1.User opens the login page
+2.User enters valid username and password
+3.User clicks the Login button
+4.System verifies credentials
+5.User is redirected to the dashboard
+✔ Expected Result: Login successful
+
+
+2. draw a state transition diagram and state transition table for product search and add to cart:
+1.State Transition Diagram:
+[Start]
+   |
+[Home Page]
+   |
+(Search Product)
+   |
+[Search Results]
+   |
+(Select Product)
+   |
+[Product Details]
+   |
+(Add to Cart)
+   |
+[Product Added to Cart]
+   |
+(View Cart / Continue Shopping)
+   
+[End]
+
+2. State Transition Table:
+
+| Current State         | Event / Action    | Next State            | Output                  |
+| --------------------- | ----------------- | --------------------- | ----------------------- |
+| Home Page             | Search product    | Search Results        | Product list displayed  |
+| Search Results        | Select product    | Product Details       | Product details shown   |
+| Search Results        | No product found  | Search Results        | No results message      |
+| Product Details       | Add to cart       | Product Added to Cart | Item added confirmation |
+| Product Details       | Cancel            | Search Results        | Back to results         |
+| Product Added to Cart | View cart         | End                   | Cart page shown         |
+| Product Added to Cart | Continue shopping | Home Page             | Back to homepage        |
+
+   
+
